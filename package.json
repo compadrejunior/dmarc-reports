@@ -38,6 +38,6 @@
     "helmet": "^8.0.0",
     "magic-bytes.js": "^1.10.0",
     "mongoose": "^8.24.10",
-    "multer": "2.3.0"
+    "multer": "2.5.0"
   }
 }
